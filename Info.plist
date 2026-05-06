@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleExecutable</key>
+    <string>HeartPrint</string>
+    <key>CFBundleIdentifier</key>
+    <string>com.benlukka.HeartPrint</string>
+    <key>CFBundleName</key>
+    <string>HeartPrint</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>1.0</string>
+    <key>NSBluetoothAlwaysUsageDescription</key>
+    <string>HeartPrint needs Bluetooth access to scan for and connect to heart rate monitors.</string>
+    <key>NSBluetoothPeripheralUsageDescription</key>
+    <string>HeartPrint needs Bluetooth access to scan for and connect to heart rate monitors.</string>
+</dict>
+</plist>
